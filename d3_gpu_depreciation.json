@@ -1,0 +1,1334 @@
+[
+  {
+    "month": 0,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 100.0
+  },
+  {
+    "month": 1,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 97.045
+  },
+  {
+    "month": 2,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 94.176
+  },
+  {
+    "month": 3,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 91.393
+  },
+  {
+    "month": 4,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 88.692
+  },
+  {
+    "month": 5,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 86.071
+  },
+  {
+    "month": 6,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 83.527
+  },
+  {
+    "month": 7,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 81.058
+  },
+  {
+    "month": 8,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 78.663
+  },
+  {
+    "month": 9,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 76.338
+  },
+  {
+    "month": 10,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 74.082
+  },
+  {
+    "month": 11,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 71.892
+  },
+  {
+    "month": 12,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 69.768
+  },
+  {
+    "month": 13,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 67.706
+  },
+  {
+    "month": 14,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 65.705
+  },
+  {
+    "month": 15,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 63.763
+  },
+  {
+    "month": 16,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 61.878
+  },
+  {
+    "month": 17,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 60.05
+  },
+  {
+    "month": 18,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 58.275
+  },
+  {
+    "month": 19,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 56.553
+  },
+  {
+    "month": 20,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 54.881
+  },
+  {
+    "month": 21,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 53.259
+  },
+  {
+    "month": 22,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 51.685
+  },
+  {
+    "month": 23,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 50.158
+  },
+  {
+    "month": 24,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 48.675
+  },
+  {
+    "month": 25,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 47.237
+  },
+  {
+    "month": 26,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 45.841
+  },
+  {
+    "month": 27,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 44.486
+  },
+  {
+    "month": 28,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 43.171
+  },
+  {
+    "month": 29,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 41.895
+  },
+  {
+    "month": 30,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 40.657
+  },
+  {
+    "month": 31,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 39.455
+  },
+  {
+    "month": 32,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 38.289
+  },
+  {
+    "month": 33,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 37.158
+  },
+  {
+    "month": 34,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 36.059
+  },
+  {
+    "month": 35,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 34.994
+  },
+  {
+    "month": 36,
+    "gpu": "H100",
+    "scenario": "Base",
+    "value": 33.96
+  },
+  {
+    "month": 0,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 100.0
+  },
+  {
+    "month": 1,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 97.824
+  },
+  {
+    "month": 2,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 95.695
+  },
+  {
+    "month": 3,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 93.613
+  },
+  {
+    "month": 4,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 91.576
+  },
+  {
+    "month": 5,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 89.583
+  },
+  {
+    "month": 6,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 87.634
+  },
+  {
+    "month": 7,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 85.727
+  },
+  {
+    "month": 8,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 83.862
+  },
+  {
+    "month": 9,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 82.037
+  },
+  {
+    "month": 10,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 80.252
+  },
+  {
+    "month": 11,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 78.506
+  },
+  {
+    "month": 12,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 76.797
+  },
+  {
+    "month": 13,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 75.126
+  },
+  {
+    "month": 14,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 73.492
+  },
+  {
+    "month": 15,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 71.892
+  },
+  {
+    "month": 16,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 70.328
+  },
+  {
+    "month": 17,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 68.798
+  },
+  {
+    "month": 18,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 67.301
+  },
+  {
+    "month": 19,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 65.836
+  },
+  {
+    "month": 20,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 64.404
+  },
+  {
+    "month": 21,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 63.002
+  },
+  {
+    "month": 22,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 61.631
+  },
+  {
+    "month": 23,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 60.29
+  },
+  {
+    "month": 24,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 58.978
+  },
+  {
+    "month": 25,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 57.695
+  },
+  {
+    "month": 26,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 56.44
+  },
+  {
+    "month": 27,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 55.211
+  },
+  {
+    "month": 28,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 54.01
+  },
+  {
+    "month": 29,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 52.835
+  },
+  {
+    "month": 30,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 51.685
+  },
+  {
+    "month": 31,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 50.56
+  },
+  {
+    "month": 32,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 49.46
+  },
+  {
+    "month": 33,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 48.384
+  },
+  {
+    "month": 34,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 47.331
+  },
+  {
+    "month": 35,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 46.301
+  },
+  {
+    "month": 36,
+    "gpu": "H100",
+    "scenario": "Bull",
+    "value": 45.294
+  },
+  {
+    "month": 0,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 100.0
+  },
+  {
+    "month": 1,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 95.983
+  },
+  {
+    "month": 2,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 92.127
+  },
+  {
+    "month": 3,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 88.426
+  },
+  {
+    "month": 4,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 84.874
+  },
+  {
+    "month": 5,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 81.465
+  },
+  {
+    "month": 6,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 78.192
+  },
+  {
+    "month": 7,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 75.051
+  },
+  {
+    "month": 8,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 72.036
+  },
+  {
+    "month": 9,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 69.143
+  },
+  {
+    "month": 10,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 66.365
+  },
+  {
+    "month": 11,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 63.699
+  },
+  {
+    "month": 12,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 61.14
+  },
+  {
+    "month": 13,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 58.684
+  },
+  {
+    "month": 14,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 56.327
+  },
+  {
+    "month": 15,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 54.064
+  },
+  {
+    "month": 16,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 51.892
+  },
+  {
+    "month": 17,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 49.808
+  },
+  {
+    "month": 18,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 47.807
+  },
+  {
+    "month": 19,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 45.886
+  },
+  {
+    "month": 20,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 44.043
+  },
+  {
+    "month": 21,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 42.274
+  },
+  {
+    "month": 22,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 40.576
+  },
+  {
+    "month": 23,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 38.946
+  },
+  {
+    "month": 24,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 37.381
+  },
+  {
+    "month": 25,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 35.88
+  },
+  {
+    "month": 26,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 34.438
+  },
+  {
+    "month": 27,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 33.055
+  },
+  {
+    "month": 28,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 31.727
+  },
+  {
+    "month": 29,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 30.453
+  },
+  {
+    "month": 30,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 29.229
+  },
+  {
+    "month": 31,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 28.055
+  },
+  {
+    "month": 32,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 26.928
+  },
+  {
+    "month": 33,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 25.846
+  },
+  {
+    "month": 34,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 24.808
+  },
+  {
+    "month": 35,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 23.812
+  },
+  {
+    "month": 36,
+    "gpu": "H100",
+    "scenario": "Stress",
+    "value": 22.855
+  },
+  {
+    "month": 0,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 100.0
+  },
+  {
+    "month": 1,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 96.079
+  },
+  {
+    "month": 2,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 92.312
+  },
+  {
+    "month": 3,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 88.692
+  },
+  {
+    "month": 4,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 85.214
+  },
+  {
+    "month": 5,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 81.873
+  },
+  {
+    "month": 6,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 78.663
+  },
+  {
+    "month": 7,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 75.578
+  },
+  {
+    "month": 8,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 72.615
+  },
+  {
+    "month": 9,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 69.768
+  },
+  {
+    "month": 10,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 67.032
+  },
+  {
+    "month": 11,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 64.404
+  },
+  {
+    "month": 12,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 61.878
+  },
+  {
+    "month": 13,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 59.452
+  },
+  {
+    "month": 14,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 57.121
+  },
+  {
+    "month": 15,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 54.881
+  },
+  {
+    "month": 16,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 52.729
+  },
+  {
+    "month": 17,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 50.662
+  },
+  {
+    "month": 18,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 48.675
+  },
+  {
+    "month": 19,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 46.767
+  },
+  {
+    "month": 20,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 44.933
+  },
+  {
+    "month": 21,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 43.171
+  },
+  {
+    "month": 22,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 41.478
+  },
+  {
+    "month": 23,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 39.852
+  },
+  {
+    "month": 24,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 38.289
+  },
+  {
+    "month": 25,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 36.788
+  },
+  {
+    "month": 26,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 35.345
+  },
+  {
+    "month": 27,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 33.96
+  },
+  {
+    "month": 28,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 32.628
+  },
+  {
+    "month": 29,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 31.349
+  },
+  {
+    "month": 30,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 30.119
+  },
+  {
+    "month": 31,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 28.938
+  },
+  {
+    "month": 32,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 27.804
+  },
+  {
+    "month": 33,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 26.714
+  },
+  {
+    "month": 34,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 25.666
+  },
+  {
+    "month": 35,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 24.66
+  },
+  {
+    "month": 36,
+    "gpu": "A100",
+    "scenario": "Base",
+    "value": 23.693
+  },
+  {
+    "month": 0,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 100.0
+  },
+  {
+    "month": 1,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 96.948
+  },
+  {
+    "month": 2,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 93.988
+  },
+  {
+    "month": 3,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 91.119
+  },
+  {
+    "month": 4,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 88.338
+  },
+  {
+    "month": 5,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 85.642
+  },
+  {
+    "month": 6,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 83.027
+  },
+  {
+    "month": 7,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 80.493
+  },
+  {
+    "month": 8,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 78.036
+  },
+  {
+    "month": 9,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 75.654
+  },
+  {
+    "month": 10,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 73.345
+  },
+  {
+    "month": 11,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 71.106
+  },
+  {
+    "month": 12,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 68.935
+  },
+  {
+    "month": 13,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 66.831
+  },
+  {
+    "month": 14,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 64.791
+  },
+  {
+    "month": 15,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 62.814
+  },
+  {
+    "month": 16,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 60.896
+  },
+  {
+    "month": 17,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 59.037
+  },
+  {
+    "month": 18,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 57.235
+  },
+  {
+    "month": 19,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 55.488
+  },
+  {
+    "month": 20,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 53.794
+  },
+  {
+    "month": 21,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 52.152
+  },
+  {
+    "month": 22,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 50.56
+  },
+  {
+    "month": 23,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 49.017
+  },
+  {
+    "month": 24,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 47.521
+  },
+  {
+    "month": 25,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 46.07
+  },
+  {
+    "month": 26,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 44.664
+  },
+  {
+    "month": 27,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 43.301
+  },
+  {
+    "month": 28,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 41.979
+  },
+  {
+    "month": 29,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 40.698
+  },
+  {
+    "month": 30,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 39.455
+  },
+  {
+    "month": 31,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 38.251
+  },
+  {
+    "month": 32,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 37.083
+  },
+  {
+    "month": 33,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 35.951
+  },
+  {
+    "month": 34,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 34.854
+  },
+  {
+    "month": 35,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 33.79
+  },
+  {
+    "month": 36,
+    "gpu": "A100",
+    "scenario": "Bull",
+    "value": 32.759
+  },
+  {
+    "month": 0,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 100.0
+  },
+  {
+    "month": 1,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 94.838
+  },
+  {
+    "month": 2,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 89.942
+  },
+  {
+    "month": 3,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 85.3
+  },
+  {
+    "month": 4,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 80.896
+  },
+  {
+    "month": 5,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 76.721
+  },
+  {
+    "month": 6,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 72.76
+  },
+  {
+    "month": 7,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 69.004
+  },
+  {
+    "month": 8,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 65.442
+  },
+  {
+    "month": 9,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 62.064
+  },
+  {
+    "month": 10,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 58.86
+  },
+  {
+    "month": 11,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 55.822
+  },
+  {
+    "month": 12,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 52.941
+  },
+  {
+    "month": 13,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 50.208
+  },
+  {
+    "month": 14,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 47.616
+  },
+  {
+    "month": 15,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 45.158
+  },
+  {
+    "month": 16,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 42.827
+  },
+  {
+    "month": 17,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 40.616
+  },
+  {
+    "month": 18,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 38.52
+  },
+  {
+    "month": 19,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 36.531
+  },
+  {
+    "month": 20,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 34.646
+  },
+  {
+    "month": 21,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 32.857
+  },
+  {
+    "month": 22,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 31.161
+  },
+  {
+    "month": 23,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 29.553
+  },
+  {
+    "month": 24,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 28.027
+  },
+  {
+    "month": 25,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 26.58
+  },
+  {
+    "month": 26,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 25.208
+  },
+  {
+    "month": 27,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 23.907
+  },
+  {
+    "month": 28,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 22.673
+  },
+  {
+    "month": 29,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 21.503
+  },
+  {
+    "month": 30,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 20.393
+  },
+  {
+    "month": 31,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 19.34
+  },
+  {
+    "month": 32,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 18.342
+  },
+  {
+    "month": 33,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 17.395
+  },
+  {
+    "month": 34,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 16.497
+  },
+  {
+    "month": 35,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 15.645
+  },
+  {
+    "month": 36,
+    "gpu": "A100",
+    "scenario": "Stress",
+    "value": 14.838
+  }
+]
